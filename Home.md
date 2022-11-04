@@ -12,6 +12,7 @@ Welcome to the unified-io-inference wiki!
    * Identify parts of speech
    * Collect noun-phrases ("soccer player", "police officer",  etc.)
    * Collect template of noun-phrases, including possibly "[] sitting down","[] holding a []" 
+   * Work to get long phrases containing multiple nouns: "a man in uniform talks to people"
  * Use unified-IO `refexp(...)`  
    * find bounding boxes of noun-phrases
    * add error handling for cases where it fails
